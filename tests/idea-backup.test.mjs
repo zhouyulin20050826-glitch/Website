@@ -27,13 +27,13 @@ test('complete backup round trip preserves rich text, layout and binary image/vi
 });
 
 test('invalid backups and unsafe media cannot replace existing content',async()=>{
-  assert.throws(()=>decodeBackup({sections:[]}),/完整 JSON/);
+  assert.throws(()=>decodeBackup({sections:[]}),/complete JSON backup/);
   const encoded=await createBackup(fixture());
   encoded.deck.sections[0].media[0].file.data='invalid-base64!!';
-  assert.throws(()=>decodeBackup(encoded),/媒体/);
+  assert.throws(()=>decodeBackup(encoded),/media file/);
   encoded.deck.sections[0].media[0].file={type:'text/html',data:btoa('<script>alert(1)</script>')};
-  assert.throws(()=>decodeBackup(encoded),/媒体/);
-  assert.throws(()=>normalizeDeck({version:99,cover:{},sections:[]}),/更新版本/);
+  assert.throws(()=>decodeBackup(encoded),/media file/);
+  assert.throws(()=>normalizeDeck({version:99,cover:{},sections:[]}),/newer editor/);
 });
 
 test('large video backups validate and decode without overflowing the regular expression stack',()=>{
@@ -92,10 +92,10 @@ test('missing or unpublished content falls back, while broken publications repor
   assert.equal(await loadPublishedDeck(new URL('https://example.com/'),async()=>new Response('',{status:404})),null);
   const blank={format:'tape-mind-idea',formatVersion:1,revision:null,deck:null};
   assert.equal(await loadPublishedDeck(new URL('https://example.com/'),async()=>Response.json(blank)),null);
-  await assert.rejects(loadPublishedDeck(new URL('https://example.com/'),async()=>new Response('',{status:500})),/无法加载/);
+  await assert.rejects(loadPublishedDeck(new URL('https://example.com/'),async()=>new Response('',{status:500})),/temporarily unavailable/);
   const encoded=await createBackup(fixture());
   encoded.revision='test';encoded.deck.sections[0].media[0].asset='https://attacker.example/file';
-  await assert.rejects(loadPublishedDeck(new URL('https://example.com/'),async()=>Response.json(encoded)),/媒体地址/);
+  await assert.rejects(loadPublishedDeck(new URL('https://example.com/'),async()=>Response.json(encoded)),/invalid media address/);
 });
 
 test('legacy export reads the original database without writing and produces an importable backup',async()=>{

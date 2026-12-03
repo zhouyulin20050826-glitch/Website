@@ -97,7 +97,7 @@
     "blocks": [
       {
         "type": "text",
-        "text": "这周生成的模型"
+        "text": "Models generated this week"
       },
       {
         "type": "images",
@@ -145,7 +145,7 @@
       },
       {
         "type": "text",
-        "text": "Development Progress |尝试在UE5里将FirstPersonCharacter替换成之前生成的角色"
+        "text": "Development Progress |Tried to replace FirstPersonCharacter in UE5 with the character I generated earlier."
       },
       {
         "type": "images",
@@ -155,15 +155,15 @@
       },
       {
         "type": "text",
-        "text": "What I Did |导入之后发现因为不清楚怎么把绑定的骨骼导入并替换动画导致没有成功，询问了AI也没有搞清楚怎么实现，所以打算先搭建场景"
+        "text": "What I Did |After importing the character, I could not work out how to import its rigged skeleton and replace the animations, so the replacement did not succeed. I asked AI but still could not work out how to do it, so I decided to build the scene first."
       },
       {
         "type": "text",
-        "text": "Existing Problems |没有实现角色替换"
+        "text": "Existing Problems |I have not managed to replace the character."
       },
       {
         "type": "text",
-        "text": "Possible Solution |查找一个相关教程视频然后遇到问题继续讯问AI"
+        "text": "Possible Solution |Find a relevant tutorial video, then continue asking AI about any problems I encounter."
       },
       {
         "type": "date",
@@ -171,11 +171,11 @@
       },
       {
         "type": "text",
-        "text": "Development Progress |尝试在UE5里用之前生成的模型搭建场景"
+        "text": "Development Progress |Tried to build a scene in UE5 using the models I generated earlier."
       },
       {
         "type": "text",
-        "text": "What I Did |我之前从Hyper3D里导出的模型格式是FBX，导入UE5后发现无法导入Static Mesh，询问AI后通过Blender转换为GLB格式再重新导入"
+        "text": "What I Did |The model I had exported from Hyper3D was in FBX format. When I imported it into UE5, I found that it could not be imported as a Static Mesh. After asking AI, I converted it to GLB in Blender and imported it again."
       },
       {
         "type": "images",
@@ -197,7 +197,7 @@
       },
       {
         "type": "text",
-        "text": "To-do List |继续搭建场景。实现角色替换，并在角色手上加上枪，实现键盘操控枪的方向变换"
+        "text": "To-do List |Continue building the scene. Replace the character, add a gun to the character's hand, and make it possible to change the gun's direction with the keyboard."
       }
     ],
     "imageCount": 9
@@ -213,11 +213,11 @@
       },
       {
         "type": "text",
-        "text": "Development Progress |整理了TodoList"
+        "text": "Development Progress |Organised the to-do list."
       },
       {
         "type": "text",
-        "text": "What I Did |先在Word里整理了一下需要实现的功能，便于后面使用Codex对项目进行修改的时候查漏补缺"
+        "text": "What I Did |I first listed the features I needed to implement in Word, so I could check for anything missing when using Codex to modify the project later."
       },
       {
         "type": "images",
@@ -231,11 +231,11 @@
       },
       {
         "type": "text",
-        "text": "Development Progress |尝试用Codex实现Enemy的移动"
+        "text": "Development Progress |Tried to implement Enemy movement with Codex."
       },
       {
         "type": "text",
-        "text": "What I Did |在UE里打开了MCP，然后把文件夹给到Codex之后告诉它我需要实现的功能并且把其中重要的部分截图放入对话"
+        "text": "What I Did |I enabled MCP in UE, gave Codex the project folder, described the features I wanted to implement, and added screenshots of important parts to the conversation."
       },
       {
         "type": "images",
@@ -258,11 +258,11 @@
       },
       {
         "type": "text",
-        "text": "Existing Problems |首先我发现即使在UE文件里开了MCP，并且把文件夹放入Codex项目中，好像还是要先问它MCP有没有正常运行并让它通过MCP对UE文件进行修改，不然Codex还是会优先使用C＋＋。并且由于我导入场景模型的时候没有注意物体的大小，导致角色放入场景后太大，所以我调整了BP_FirstPersonCharacter和BP_Enemy的大小，但可能是因为在调整碰撞体的过程中我移动了Skeleton的位置，导致Codex在实现走路的功能时角色总是不能贴地，后来我通过多次修改和调整角色大小和地面高度大概解决了这个问题。此外我发现Codex经常会有在修改一个功能的过程中把之前实现过的功能也改掉的问题，所以对于某些关键功能要在重发指令的时候也强调一下，并且在实现重要功能之后备份一份文件。但是Enemy还是没有实现遇到大的障碍物之后绕行的功能。"
+        "text": "Existing Problems |First, I found that even after enabling MCP in UE and adding the folder to the Codex project, I still seemed to need to ask Codex whether MCP was running properly and explicitly tell it to modify the UE files through MCP; otherwise, it tended to use C++ first. I also had not checked the scale of the scene models when importing them, so the character was too large in the scene. I resized BP_FirstPersonCharacter and BP_Enemy, but I may have moved the Skeleton while adjusting the collision body. As a result, when Codex implemented walking, the character would not stay on the ground. After several adjustments to the character's size and the ground height, I more or less resolved that issue. I also noticed that Codex often changes features it had implemented earlier while working on a new one. I therefore need to repeat requirements for key features when giving new instructions and back up the project after implementing important features. However, Enemy still cannot move around large obstacles."
       },
       {
         "type": "text",
-        "text": "Possible Solution |查找一个相关教程视频然后遇到问题继续就单个问题让AI进行调整"
+        "text": "Possible Solution |Find a relevant tutorial video, then ask AI to adjust each issue individually as it arises."
       },
       {
         "type": "date",
@@ -270,11 +270,11 @@
       },
       {
         "type": "text",
-        "text": "Development Progress |尝试用Codex实现BP_FirstPersonCharacter瞄准和射击的功能"
+        "text": "Development Progress |Tried to implement aiming and shooting for BP_FirstPersonCharacter with Codex."
       },
       {
         "type": "text",
-        "text": "What I Did |继续让Codex通过MCP帮我实现功能"
+        "text": "What I Did |Continued asking Codex to implement the features through MCP."
       },
       {
         "type": "images",
@@ -288,11 +288,11 @@
       },
       {
         "type": "text",
-        "text": "Existing Problems |我开始直接把枪的Static mesh放进了角色的手部插槽，我发现这样不仅很难确定枪和角色的相对方向，而且之后无法替换模型，所以我做了一个BP_Gun并且放了Arrow。但是在调整别的功能的过程中原本实现的瞄准射线的功能一直在被修改。"
+        "text": "Existing Problems |At first, I placed the gun's Static Mesh directly in the character's hand socket. I found that this made it hard to set the gun's orientation relative to the character and prevented me from replacing the model later, so I created BP_Gun and added an Arrow component. However, the aiming ray that had already been implemented kept getting changed while I worked on other features."
       },
       {
         "type": "text",
-        "text": "Possible Solution |在大部分功能实现之后再单独修改这个功能"
+        "text": "Possible Solution |Adjust this feature separately after most of the other features have been implemented."
       },
       {
         "type": "date",
@@ -300,11 +300,11 @@
       },
       {
         "type": "text",
-        "text": "Development Progress |尝试用Codex实现让枪能向前或向后随机发射子弹，并且通过一个灯牌来提示玩家接下来随机的方向"
+        "text": "Development Progress |Tried to use Codex to make the gun randomly fire bullets forward or backward and use an illuminated sign to show the player the next randomly chosen direction."
       },
       {
         "type": "text",
-        "text": "What I Did |继续让Codex通过MCP帮我实现功能"
+        "text": "What I Did |Continued asking Codex to implement the features through MCP."
       },
       {
         "type": "images",
@@ -314,15 +314,15 @@
       },
       {
         "type": "text",
-        "text": "Existing Problems |在具体描述我想实现的功能是我的要求太过冗长，一次要实现的功能太多导致Codex没有实现"
+        "text": "Existing Problems |My description of the feature was too long, and I asked for too many things at once, so Codex did not implement it."
       },
       {
         "type": "text",
-        "text": "Possible Solution |简化要求，或者拆分为几个小的步骤分别实现，再用Codex多次调整"
+        "text": "Possible Solution |Simplify the requirements or divide them into smaller steps, then make further adjustments with Codex."
       },
       {
         "type": "text",
-        "text": "To-do List |继续实现这些功能，同时找参考生成角色的模型并放到UE里进行替换"
+        "text": "To-do List |Continue implementing these features. Also find references, generate a character model, and import it into UE to replace the current character."
       }
     ],
     "imageCount": 16
