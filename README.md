@@ -82,6 +82,8 @@ npm run dev
 - Idea Presentation：富文本、图片视频、自由文字框、拖动缩放旋转、撤销与展示锁定。
 - Working Log、Project、Feedback、About：保留原版本文案和占位内容，不擅自替换作者资料或作品。
 
+Working Log 已收录 Week Six、Week Seven、Week Nine、Week Ten 四份 Word 周记。每周的文字与图片按原文顺序编排；页面内容位于 `src/content/working-logs.json`，展示代码位于 `src/content/working-log.js`，图片位于 `public/working-log/`。新增或修订周记时，更新这些源码并推送 `main`，GitHub Pages 会自动发布。
+
 素材和提案使用 **IndexedDB 保存在当前浏览器、当前域名和端口下**。线上站点数据不会自动进入 localhost，localhost 与 127.0.0.1 也不共享数据。此次保留原数据库名称、对象仓库和数据结构，但没有增加后端、云同步或登录。摄像头需浏览器授权；未授权时显示替代效果。Google Fonts 需要网络，无网络时使用 CSS 后备字体。
 
 ## GitHub 管理

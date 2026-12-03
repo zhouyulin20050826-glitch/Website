@@ -1,0 +1,330 @@
+[
+  {
+    "id": "six",
+    "title": "Week Six",
+    "source": "Working Log_Week6.docx",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "Try to create character with AI"
+      },
+      {
+        "type": "text",
+        "text": "Gave draft to ChatGPT and asked it to create a character with a fish head and human body with T Pose and three-view drawing."
+      },
+      {
+        "type": "images",
+        "items": [
+          "/working-log/six/image-01.png",
+          "/working-log/six/image-02.png",
+          "/working-log/six/image-03.png",
+          "/working-log/six/image-04.png"
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Adjusted the style, color and angle."
+      },
+      {
+        "type": "images",
+        "items": [
+          "/working-log/six/image-05.png"
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Used the three-view drawing to create an AI model in Hunyuan AI."
+      },
+      {
+        "type": "images",
+        "items": [
+          "/working-log/six/image-06.png"
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Downloaded the FBX model and imported it to blender. Deleted the material and exported it."
+      },
+      {
+        "type": "images",
+        "items": [
+          "/working-log/six/image-07.png"
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Uploaded this FBX model to Mixamo and started the auto rigging process."
+      },
+      {
+        "type": "images",
+        "items": [
+          "/working-log/six/image-08.png",
+          "/working-log/six/image-09.png"
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Created a gun with three-view drawing with same style as the character."
+      },
+      {
+        "type": "images",
+        "items": [
+          "/working-log/six/image-10.png"
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Used the three-view drawing to create an AI model in Hunyuan AI."
+      },
+      {
+        "type": "images",
+        "items": [
+          "/working-log/six/image-11.png",
+          "/working-log/six/image-12.png"
+        ]
+      },
+      {
+        "type": "text",
+        "text": "But it is too ugly, I will try again."
+      }
+    ],
+    "imageCount": 12
+  },
+  {
+    "id": "seven",
+    "title": "Week Seven",
+    "source": "WorkingLog_Week7.docx",
+    "blocks": [
+      {
+        "type": "text",
+        "text": "这周生成的模型"
+      },
+      {
+        "type": "images",
+        "items": [
+          "/working-log/seven/image-01.png",
+          "/working-log/seven/image-02.png",
+          "/working-log/seven/image-03.png"
+        ]
+      },
+      {
+        "type": "images",
+        "items": [
+          "/working-log/seven/image-04.png",
+          "/working-log/seven/image-05.png",
+          "/working-log/seven/image-06.png",
+          "/working-log/seven/image-07.png",
+          "/working-log/seven/image-08.png",
+          "/working-log/seven/image-09.png",
+          "/working-log/seven/image-10.png",
+          "/working-log/seven/image-11.png",
+          "/working-log/seven/image-12.png",
+          "/working-log/seven/image-13.png",
+          "/working-log/seven/image-14.png",
+          "/working-log/seven/image-15.png",
+          "/working-log/seven/image-16.png",
+          "/working-log/seven/image-17.png",
+          "/working-log/seven/image-18.png",
+          "/working-log/seven/image-19.png",
+          "/working-log/seven/image-20.png",
+          "/working-log/seven/image-21.png",
+          "/working-log/seven/image-22.png"
+        ]
+      }
+    ],
+    "imageCount": 22
+  },
+  {
+    "id": "nine",
+    "title": "Week Nine",
+    "source": "WorkingLog_Week9.docx",
+    "blocks": [
+      {
+        "type": "date",
+        "text": "Date |11.7"
+      },
+      {
+        "type": "text",
+        "text": "Development Progress |尝试在UE5里将FirstPersonCharacter替换成之前生成的角色"
+      },
+      {
+        "type": "images",
+        "items": [
+          "/working-log/nine/image-01.png"
+        ]
+      },
+      {
+        "type": "text",
+        "text": "What I Did |导入之后发现因为不清楚怎么把绑定的骨骼导入并替换动画导致没有成功，询问了AI也没有搞清楚怎么实现，所以打算先搭建场景"
+      },
+      {
+        "type": "text",
+        "text": "Existing Problems |没有实现角色替换"
+      },
+      {
+        "type": "text",
+        "text": "Possible Solution |查找一个相关教程视频然后遇到问题继续讯问AI"
+      },
+      {
+        "type": "date",
+        "text": "Date |11.9"
+      },
+      {
+        "type": "text",
+        "text": "Development Progress |尝试在UE5里用之前生成的模型搭建场景"
+      },
+      {
+        "type": "text",
+        "text": "What I Did |我之前从Hyper3D里导出的模型格式是FBX，导入UE5后发现无法导入Static Mesh，询问AI后通过Blender转换为GLB格式再重新导入"
+      },
+      {
+        "type": "images",
+        "items": [
+          "/working-log/nine/image-02.png",
+          "/working-log/nine/image-03.png",
+          "/working-log/nine/image-04.png",
+          "/working-log/nine/image-05.png"
+        ]
+      },
+      {
+        "type": "images",
+        "items": [
+          "/working-log/nine/image-06.png",
+          "/working-log/nine/image-07.png",
+          "/working-log/nine/image-08.png",
+          "/working-log/nine/image-09.png"
+        ]
+      },
+      {
+        "type": "text",
+        "text": "To-do List |继续搭建场景。实现角色替换，并在角色手上加上枪，实现键盘操控枪的方向变换"
+      }
+    ],
+    "imageCount": 9
+  },
+  {
+    "id": "ten",
+    "title": "Week Ten",
+    "source": "WorkingLog_Week10.docx",
+    "blocks": [
+      {
+        "type": "date",
+        "text": "Date |11.14"
+      },
+      {
+        "type": "text",
+        "text": "Development Progress |整理了TodoList"
+      },
+      {
+        "type": "text",
+        "text": "What I Did |先在Word里整理了一下需要实现的功能，便于后面使用Codex对项目进行修改的时候查漏补缺"
+      },
+      {
+        "type": "images",
+        "items": [
+          "/working-log/ten/image-01.png"
+        ]
+      },
+      {
+        "type": "date",
+        "text": "Date |11.15"
+      },
+      {
+        "type": "text",
+        "text": "Development Progress |尝试用Codex实现Enemy的移动"
+      },
+      {
+        "type": "text",
+        "text": "What I Did |在UE里打开了MCP，然后把文件夹给到Codex之后告诉它我需要实现的功能并且把其中重要的部分截图放入对话"
+      },
+      {
+        "type": "images",
+        "items": [
+          "/working-log/ten/image-02.png",
+          "/working-log/ten/image-03.png"
+        ]
+      },
+      {
+        "type": "images",
+        "items": [
+          "/working-log/ten/image-04.png",
+          "/working-log/ten/image-05.png",
+          "/working-log/ten/image-06.png",
+          "/working-log/ten/image-07.png",
+          "/working-log/ten/image-08.png",
+          "/working-log/ten/image-09.png",
+          "/working-log/ten/image-10.png"
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Existing Problems |首先我发现即使在UE文件里开了MCP，并且把文件夹放入Codex项目中，好像还是要先问它MCP有没有正常运行并让它通过MCP对UE文件进行修改，不然Codex还是会优先使用C＋＋。并且由于我导入场景模型的时候没有注意物体的大小，导致角色放入场景后太大，所以我调整了BP_FirstPersonCharacter和BP_Enemy的大小，但可能是因为在调整碰撞体的过程中我移动了Skeleton的位置，导致Codex在实现走路的功能时角色总是不能贴地，后来我通过多次修改和调整角色大小和地面高度大概解决了这个问题。此外我发现Codex经常会有在修改一个功能的过程中把之前实现过的功能也改掉的问题，所以对于某些关键功能要在重发指令的时候也强调一下，并且在实现重要功能之后备份一份文件。但是Enemy还是没有实现遇到大的障碍物之后绕行的功能。"
+      },
+      {
+        "type": "text",
+        "text": "Possible Solution |查找一个相关教程视频然后遇到问题继续就单个问题让AI进行调整"
+      },
+      {
+        "type": "date",
+        "text": "Date |11.16"
+      },
+      {
+        "type": "text",
+        "text": "Development Progress |尝试用Codex实现BP_FirstPersonCharacter瞄准和射击的功能"
+      },
+      {
+        "type": "text",
+        "text": "What I Did |继续让Codex通过MCP帮我实现功能"
+      },
+      {
+        "type": "images",
+        "items": [
+          "/working-log/ten/image-11.png",
+          "/working-log/ten/image-12.png",
+          "/working-log/ten/image-13.png",
+          "/working-log/ten/image-14.png",
+          "/working-log/ten/image-15.png"
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Existing Problems |我开始直接把枪的Static mesh放进了角色的手部插槽，我发现这样不仅很难确定枪和角色的相对方向，而且之后无法替换模型，所以我做了一个BP_Gun并且放了Arrow。但是在调整别的功能的过程中原本实现的瞄准射线的功能一直在被修改。"
+      },
+      {
+        "type": "text",
+        "text": "Possible Solution |在大部分功能实现之后再单独修改这个功能"
+      },
+      {
+        "type": "date",
+        "text": "Date |11.17"
+      },
+      {
+        "type": "text",
+        "text": "Development Progress |尝试用Codex实现让枪能向前或向后随机发射子弹，并且通过一个灯牌来提示玩家接下来随机的方向"
+      },
+      {
+        "type": "text",
+        "text": "What I Did |继续让Codex通过MCP帮我实现功能"
+      },
+      {
+        "type": "images",
+        "items": [
+          "/working-log/ten/image-16.png"
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Existing Problems |在具体描述我想实现的功能是我的要求太过冗长，一次要实现的功能太多导致Codex没有实现"
+      },
+      {
+        "type": "text",
+        "text": "Possible Solution |简化要求，或者拆分为几个小的步骤分别实现，再用Codex多次调整"
+      },
+      {
+        "type": "text",
+        "text": "To-do List |继续实现这些功能，同时找参考生成角色的模型并放到UE里进行替换"
+      }
+    ],
+    "imageCount": 16
+  }
+]

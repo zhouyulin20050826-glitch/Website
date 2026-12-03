@@ -16,6 +16,7 @@ document.querySelectorAll('.signal').forEach(el=>el.addEventListener('click',cam
 
 
 if(page === 'visual') await import('./features/references.js');
+if(page === 'log') await import('./styles/working-log.css');
 if(page === 'idea') {
   await import('./styles/idea-editor.css');
   await import('./features/idea-editor.js');
