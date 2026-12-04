@@ -15,6 +15,7 @@ function cameraGlitch(){
 document.querySelectorAll('.signal').forEach(el=>el.addEventListener('click',cameraGlitch));
 
 
+if(page === 'home') await import('./styles/project-identity.css');
 if(page === 'visual') await import('./features/references.js');
 if(page === 'log') await import('./styles/working-log.css');
 if(page === 'idea') {
