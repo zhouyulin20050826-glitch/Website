@@ -1,0 +1,41 @@
+body[data-page="project"] .page-intro h1 {
+  font-size: clamp(2.4rem, 7.3vw, 7.5rem);
+  line-height: .9;
+}
+
+.project-video-frame {
+  position: sticky;
+  top: 190px;
+  padding: clamp(18px, 3vw, 42px);
+}
+
+.project-video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2250 / 1272;
+  object-fit: contain;
+  background: #000;
+  border: 3px solid var(--acid);
+}
+
+.project-todo { min-width: 0; }
+.project-todo h2 {
+  margin: 16px 0 36px;
+  font-size: clamp(2.8rem, 5vw, 5rem);
+}
+.project-todo section { border-top: 3px solid var(--ink); padding: 24px 0 32px; }
+.project-todo h3 { margin: 0 0 16px; font: clamp(1.5rem, 2.2vw, 2.2rem)/1.1 var(--display); }
+.project-todo p, .project-todo li { font-size: clamp(1.15rem, 1.5vw, 1.45rem); }
+.project-todo ol { padding-left: 1.5em; margin: 0 0 20px; }
+.project-todo li + li { margin-top: 9px; }
+.project-todo p { margin: 0 0 20px; }
+.project-reference-grid { display: grid; gap: 10px; }
+.prank-references { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.style-references { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.project-reference-grid img { display: block; width: 100%; height: auto; border: 2px solid var(--ink); background: var(--paper); }
+
+@media (max-width: 800px) {
+  .project-video-frame { position: static; padding: 18px; }
+  .project-void { min-height: auto; }
+  .project-todo { padding: 28px; }
+}
