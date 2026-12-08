@@ -76,6 +76,7 @@ h1, h2, h3, .brand, .eyebrow, .tag, strong { letter-spacing: .01em !important; }
 }
 .hero-copy { padding: clamp(30px,5vw,76px); text-shadow: 3px 3px 0 var(--paper); }
 .hero-copy h1 { font-family: var(--display); font-size: clamp(4.5rem,11vw,11rem); line-height: .83; max-width: 8ch; }
+.hero-copy h1.hero-title-workflow { font-size: clamp(2.5rem,6vw,7rem); max-width: none; }
 .hero-copy h1 i { color: var(--signal); transform: translateX(4vw) rotate(-3deg); text-shadow: 4px 4px 0 var(--ink); }
 .hero-meta { grid-template-columns: 1fr; max-width: 320px; background: rgba(255,247,214,.9); padding: 14px 18px; border: var(--line); border-radius: 31px 8px 28px 5px / 9px 25px 7px 23px; box-shadow: 7px 7px 0 var(--ink); }
 .hero-meta div { border-top: 3px dashed var(--ink); }
