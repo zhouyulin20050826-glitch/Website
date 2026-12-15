@@ -326,5 +326,41 @@
       }
     ],
     "imageCount": 16
+  },
+  {
+    "id": "eleven",
+    "title": "Week Eleven",
+    "source": "WorkingLog_Week11.docx",
+    "blocks": [
+      { "type": "date", "text": "Date |11.23–11.27" },
+      { "type": "text", "text": "Development Progress |Began experimenting with character generation." },
+      { "type": "text", "text": "What I Did |I first used characters from Stephen Chow's film The Mermaid and the game Splatoon as references. I asked ChatGPT to generate four-view character sheets for four enemies and BP_FirstPersonCharacter, then used Tripo AI to generate the character models." },
+      { "type": "images", "items": [
+        "/working-log/eleven/image-01.png",
+        "/working-log/eleven/image-02.png",
+        "/working-log/eleven/image-03.png",
+        "/working-log/eleven/image-04.png",
+        "/working-log/eleven/image-05.png",
+        "/working-log/eleven/image-06.png",
+        "/working-log/eleven/image-07.png",
+        "/working-log/eleven/image-08.png",
+        "/working-log/eleven/image-09.png",
+        "/working-log/eleven/image-10.png",
+        "/working-log/eleven/image-11.png"
+      ] },
+      { "type": "date", "text": "Date |11.28–11.29" },
+      { "type": "text", "text": "Development Progress |Rigged the characters with Mixamo and replaced the original character meshes in Unreal Engine." },
+      { "type": "text", "text": "What I Did |I created walking, death, and player-grabbing poses for each of the four enemies and exported them as FBX files. I then asked Codex to replace the characters and their collision settings and import the corresponding animations." },
+      { "type": "text", "text": "I forgot to take screenshots at the time. When I tried to take them later, the images would no longer load." },
+      { "type": "images", "items": [
+        "/working-log/eleven/image-12.png",
+        "/working-log/eleven/image-13.png",
+        "/working-log/eleven/image-14.png"
+      ] },
+      { "type": "text", "text": "Existing Problems |After replacing the enemies, I encountered collision issues. Some characters would only register a hit at a specific location, which was necessary to trigger the next step of the logic." },
+      { "type": "text", "text": "Possible Solution |Tell the AI the specific problem with each enemy and adjust them one by one." },
+      { "type": "text", "text": "To-do List |Fix the collision issues and improve the game mechanics." }
+    ],
+    "imageCount": 14
   }
 ]
