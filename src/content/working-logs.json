@@ -363,4 +363,187 @@
     ],
     "imageCount": 14
   }
+,
+{
+  "id": "twelve",
+  "title": "Week Twelve",
+  "source": "WorkingLog_Week12.docx",
+  "blocks": [
+    {
+      "type": "date",
+      "text": "Date | 12.2–12.3"
+    },
+    {
+      "type": "text",
+      "text": "Development Progress | After implementing the core features, I began adjusting the mechanics based on playtesting."
+    },
+    {
+      "type": "text",
+      "text": "What I Did | I mainly adjusted where the hint light and enemies appeared. Initially, the hint light spawned in the center of the scene so the player would have to return there after every six shots. Testing showed that this made the game too difficult, so I made the light follow the player. Because nearby objects could block it as the player moved, I gave the light a material that remains visible through obstructions."
+    },
+    {
+      "type": "images",
+      "items": [
+        "/working-log/twelve/image-01.png",
+        "/working-log/twelve/image-02.png",
+        "/working-log/twelve/image-03.png"
+      ]
+    },
+    {
+      "type": "date",
+      "text": "Date | 12.3–12.4"
+    },
+    {
+      "type": "text",
+      "text": "Development Progress | Repaired mechanics that had already been implemented."
+    },
+    {
+      "type": "text",
+      "text": "What I Did | The hint light indicates the direction of the next six shots, and the player changes the gun’s aim accordingly to shoot enemies. This mechanic was complicated, and problems kept returning after it had been implemented. I continued refining and checking it in Codex."
+    },
+    {
+      "type": "images",
+      "items": [
+        "/working-log/twelve/image-04.png",
+        "/working-log/twelve/image-05.png"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "I later found that UE5 required a left mouse click before the game would start. This overlapped with the left click used to fire bullets and could mislead the player. I changed the game so it starts as soon as the player enters the scene, without a click."
+    },
+    {
+      "type": "images",
+      "items": [
+        "/working-log/twelve/image-06.png"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Existing Problems | Problems that had been fixed kept recurring."
+    },
+    {
+      "type": "text",
+      "text": "Possible Solution | Leave the recurring issues until the end, then make one final round of fixes."
+    },
+    {
+      "type": "text",
+      "text": "To-do List | Design the UI and sound."
+    }
+  ],
+  "imageCount": 6
+},
+{
+  "id": "thirteen",
+  "title": "Week Thirteen",
+  "source": "WorkingLog_Week13.docx",
+  "blocks": [
+    {
+      "type": "date",
+      "text": "Date | 12.15–12.18"
+    },
+    {
+      "type": "text",
+      "text": "Development Progress | Completed the UI and sound design."
+    },
+    {
+      "type": "text",
+      "text": "What I Did | I looked for background references on Bilibili, then captured images and names of all the prank props in the film Prank Expert. I asked AI to generate UI designs for eight prank items."
+    },
+    {
+      "type": "images",
+      "items": [
+        "/working-log/thirteen/image-01.png",
+        "/working-log/thirteen/image-02.png"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "I then used the Sorrowful Rice scene from The God of Cookery as a background, together with the front view of the enemy I had generated earlier. I asked AI to create the controls, death, victory, and other UI screens."
+    },
+    {
+      "type": "images",
+      "items": [
+        "/working-log/thirteen/image-03.png",
+        "/working-log/thirteen/image-04.png",
+        "/working-log/thirteen/image-05.png",
+        "/working-log/thirteen/image-06.png",
+        "/working-log/thirteen/image-07.png"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "I imported these UI assets into UE5."
+    },
+    {
+      "type": "images",
+      "items": [
+        "/working-log/thirteen/image-08.png"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "I then began sound design, searching Freesound for suitable sound effects and downloading them."
+    },
+    {
+      "type": "images",
+      "items": [
+        "/working-log/thirteen/image-09.png"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "I imported the sound effects and background music I found on QQ Music into CapCut. There, I trimmed them, added fade-ins and fade-outs, adjusted their volume, and converted their formats."
+    },
+    {
+      "type": "images",
+      "items": [
+        "/working-log/thirteen/image-10.png",
+        "/working-log/thirteen/image-11.jpeg"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "I imported these sounds into UE5."
+    },
+    {
+      "type": "images",
+      "items": [
+        "/working-log/thirteen/image-12.png"
+      ]
+    },
+    {
+      "type": "date",
+      "text": "Date | 12.18–12.20"
+    },
+    {
+      "type": "text",
+      "text": "Development Progress | Added the previously generated UI and edited sound to the game."
+    },
+    {
+      "type": "text",
+      "text": "What I Did | I told Codex the condition that should trigger each UI element and when each sound should play."
+    },
+    {
+      "type": "images",
+      "items": [
+        "/working-log/thirteen/image-13.png",
+        "/working-log/thirteen/image-14.png",
+        "/working-log/thirteen/image-15.png"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "I entered the game to test it and adjusted effects that did not match my expectations, such as UI elements that appeared at the wrong time and sound effects that were too loud or too quiet."
+    },
+    {
+      "type": "images",
+      "items": [
+        "/working-log/thirteen/image-16.png",
+        "/working-log/thirteen/image-17.png"
+      ]
+    }
+  ],
+  "imageCount": 17
+}
 ]
